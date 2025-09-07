@@ -1,0 +1,725 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+img{
+  max-width: 100%
+}
+ul{
+  list-style: none;
+}
+a{
+  color: #333;
+  text-decoration: none;
+  transition: .3s;
+}
+a:hover{
+  color: tomato;
+}
+body{
+  font-family: "Crimson Text", serif;
+}
+.container{
+  width: 1170px;
+  margin: auto;
+}
+/* 01: Head */
+.head {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 15px 0;
+  align-items: center;
+}
+.head-contact {
+	flex-basis: 400px;
+	display: flex;
+	justify-content: flex-start;
+	gap: 20px;
+}
+
+.contact-gmail a i, .contact-phone a i {
+  font-size: 14px;
+  margin-right: 12px;
+} 
+.contact-gmail a, .contact-phone a {
+  font-size: 18px;
+  color: #666;
+}
+.contact-gmail a:hover, .contact-phone a:hover {
+	color: #e38e49;
+}
+.head-socil {
+	display: flex;
+	gap: 20px;
+}
+.head-socil i {
+	color: darkcyan;
+	font-size: 18px;
+}
+.head-socil i:hover{
+  color: #e38e49;
+}
+/* 02: Header */
+.header-area {
+  padding: 30px 0;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo img {
+  width: 100%;
+}
+.menu ul {
+  display: flex;
+  gap: 30px;
+}
+.menu ul li a {
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.menu ul li a:hover {
+	color: #E38E49;
+
+}
+.header-btn a{
+  color: #fff;
+  background-color: #E38E49;
+  padding: 10px 25px;
+  border-radius: 3px;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+.header-btn a:hover{
+  background-color: #333;
+  color: #fff;
+}
+/* 03: Banner */
+.banner-area {
+	background-position: center;
+	background-size: cover;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.banner-area::before{
+  content: "";
+  position: absolute;
+  background-color: #333;
+  width: 100%;
+  height: 100%;
+  opacity: .6;
+  z-index: 2;
+  visibility: visible;
+}
+.banner-content {
+	color: #fff;
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 4%;
+  z-index: 6;
+	text-align: left;
+  margin-top: 80px;
+}
+.banner-content h4 {
+	margin-top: 37px;
+	font-size: 90px;
+	font-weight: 600;
+	line-height: 92px;
+}
+.banner-content p {
+	font-size: 25px;
+	line-height: 31px;
+	margin: 30px 0;
+	color: #f4f4f4;
+}
+.banner-content a {
+  color: #fff;
+  text-transform: capitalize;
+  font-size: 22px;
+  margin-right: 29px;
+  border-radius: 5px;
+  padding: 20px 30px;
+  font-weight: 500;
+  background-color: #E38E49;
+  margin-top: 10px;
+  display: inline-block;
+}
+.banner-content span a {
+  color: #E38E49;
+  background-color: #fff;
+}
+.banner-content a:hover{
+  color: #E38E49;
+  background-color: #fff;
+
+}
+.banner-content span a:hover{
+  color: #fff;
+  background-color: #E38E49;
+}
+/* 04: About */
+.about-area{
+  padding: 100px 0;
+}
+.about {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 80px;
+  align-items: center;
+}
+.about-content {
+  flex-basis: 560px;
+}
+.about-content h4 {
+  color: #E38E49;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+.about-content h3 {
+  font-size: 54px;
+  font-weight: 500;
+  line-height: 56px;
+  margin: 20px 0;
+}
+
+.about-content h5 {
+  font-size: 30px;
+  font-weight: 500;
+}
+.about-content p {
+  font-size: 23px;
+  margin: 25px 0;
+}
+.about-content a {
+  text-transform: capitalize;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 15px 30px;
+  border: 1px solid #E38E49;
+  color: #E38E49;
+  display: inline-block;
+  border-radius: 5px;
+}
+.about-content a:hover {
+  color: #fff;
+  background-color: #E38E49;
+}
+/* 05: Statistics */
+ .statistics-area{
+  background-position: center;
+  background-size: cover;
+  height: 50vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+}
+.statistics-overlay::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #E38E49;
+  opacity: .9;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  visibility: visible;
+}
+.statistics {
+	display: flex;
+	z-index: 99;
+}
+
+.single-statistic {
+  flex-basis: 297px;
+  color: #fff;
+  text-align: center;
+  z-index: 8;
+} 
+.single-statistic p {
+	font-size: 60px;
+	font-weight: 600;
+}
+.single-statistic h4 {
+	font-size: 24px;
+	font-weight: 500;
+}
+/* 06: Services */
+.services-area {
+	padding: 80px 0;
+	background-color: #333;
+}
+.title {
+  text-align: center;
+}
+.title h4 {
+  color: #c49e63;
+  font-size: 20px;
+  padding: 10px;
+}
+.title h1 {
+  color: #fff;
+  font-size: 50px;
+  font-weight: 600;
+}
+.services {
+  padding: 50px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.single-service {
+  flex-basis: 277px;
+}
+.single-service h4 {
+  text-align: center;
+  color: #fff;
+  padding-top: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+.btn {
+	text-align: center;
+}
+.btn a {
+	color: #fff;
+	font-size: 20px;
+	font-weight: 600;
+	border: 1px solid #fff;
+	padding: 20px 30px;
+	display: inline-block;
+	border-radius: 5px;
+  text-transform: capitalize;
+}
+.btn a:hover{
+  background-color: #E38E49;
+}
+/* 07: Rooms */
+.rooms-area {
+	background-color: #f4f4f4;
+	padding: 80px 0;
+}
+.rooms-area .title h1{
+  color: #333;
+}
+.rooms {
+  padding: 50px 0;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.single-room {
+  flex-basis: 370px;
+}
+.single-room h4 {
+  font-size: 25px;
+  padding: 15px 0;
+  font-weight: 600;
+}
+.single-room a {
+  font-size: 21px;
+  font-weight: 600;
+  color: darkkhaki;
+}
+.single-room a span i {
+  font-size: 15px;
+  margin-right: 4px;
+}
+.single-room a:hover {
+  color: #333;
+}
+.rooms-area .btn a{
+  color: #E38E49;
+  border: 1px solid #E38E49;
+}
+.rooms-area .btn a:hover{
+  color: #fff;
+}
+/* 08: Gallery */
+
+.gallery-area {
+  background-color: #333;
+  padding: 80px 0;
+}
+.gallery {
+  padding-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.single-gallery {
+  flex-basis: 270px;
+}
+.single-gallery a img{
+  border-radius: 5px;
+}
+/* 09: Testimonials */
+
+.testimonials-area {
+  padding: 100px 0;
+  background-color: #f4f4f4;
+}
+.testimonials-area .title h1 {
+  color: #333;
+}
+.testimonials {
+  padding-top: 40px;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.single-testimonial {
+  flex-basis: 370px;
+  background-color: #fff;
+  padding: 20px;
+}
+.single-testimonial i {
+	margin-left: 50%;
+	transform: translateX(-50%);
+	padding: 10px 0;
+	font-size: 42px;
+  color: aqua;
+}
+.single-testimonial p {
+	font-size: 20px;
+	text-align: center;
+	line-height: 29px;
+}
+.client-info {
+	display: flex;
+	align-items: center;
+	margin-top: 29px;
+	justify-content: center;
+	gap: 25px;
+}
+
+.client-img img {
+  width: 80px;
+}
+.client-content h4 {
+  font-size: 20px;
+  text-align: left;
+}
+.client-content h4 span {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+}
+/* 10: Contact */
+
+.contact-area{
+  padding: 80px 0;
+}
+.contact {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.contact-info {
+  width: 50%;
+}
+.contact-form {
+  width: 50%;
+}
+.contact-info .title {
+  text-align: left;
+}
+.contact-info .title h1 {
+  color: #333;
+  font-size: 37px;
+  margin-bottom: 20px;
+}
+.contact-info .title h4 {
+  margin-bottom: 2px;
+  padding: 0;
+}
+
+.contact-info p {
+  font-size: 22px;
+  color: seagreen;
+}
+.time {
+  margin: 60px 0;
+}
+.time h4, .contact-us h4 {
+  font-size: 40px;
+  font-weight: 600;
+}
+.time ul li, .contact-us ul li {
+  margin: 20px 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: teal;
+}
+.contact-us ul li {
+  font-size: 21px;
+  margin: 20px 0;
+}
+
+.contact-form form ul li{
+  margin-bottom: 30px;
+}
+.contact-form form {
+  border: 1px solid aqua;
+  padding: 40px;
+}
+.contact-form form ul li h4 {
+  text-transform: capitalize;
+  font-size: 21px;
+  margin-bottom: 20px ;
+  color: teal;
+  font-weight: 500;
+
+}
+.contact-form form ul li input, .contact-form form ul li textarea {
+  width: 100%;
+  height: 50px;
+  border: 1px solid aqua;
+  padding: 10px;
+  border-radius: 5px;
+}
+.contact-form form ul li textarea {
+  height: 100px;
+}
+.contact-form form ul li input[type="submit"]{
+  color: #fff;
+  text-transform: capitalize;
+  background-color: tomato;
+  border-radius: 5px;
+  border: 0px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.contact-form form ul li input[type="submit"]:hover{
+  background-color: #333;
+}
+.contact-form form ul li:last-child{
+  margin-bottom: 0;
+}
+
+/* 11: Footer */
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  color: #fff;
+}
+.footer-img {
+  flex-basis: 400px;
+}
+.footer-services {
+  flex-basis: 200px;
+}
+.footer-company {
+  flex-basis: 200px;
+}
+.footer-follow {
+  flex-basis: 200px;
+}
+.footer-img p {
+	font-size: 23px;
+	margin-top: 20px;
+}
+.footer-area {
+  padding: 40px 0;
+  background-color: #000;
+}
+.footer-services h4, .footer-company h4, .footer-follow h4 {
+  font-size: 28px;
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.footer-services ul li a, .footer-company ul li a {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.footer-services ul li a:hover, .footer-company ul li a:hover {
+  color: tomato;
+}
+.footer-services ul li, .footer-company ul li {
+	margin-bottom: 20px;
+}
+
+.follow-social ul li a i {
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  line-height: 40px;
+  text-align: center;
+  font-size: 16px;
+}
+.follow-social ul li a i:hover{
+  color: #E38E49;
+  border: 1px solid tomato;
+}
+.follow-social ul {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+/* 12: Footer */
+
+.footer-main {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 20px;
+	padding-top: 30px;
+	border-top: 1px solid #55555533;
+}
+.main-left p {
+  color: cadetblue;
+  font-size: 17px;
+}
+.main-left a, .main-right a {
+  color: #fff;
+}
+.main-left a:hover, .main-right a:hover {
+  color: #e38f4a;
+}
+.main-right a {
+  margin-left: 20px;
+  font-size: 17px;
+}
+
+
+
+/* (About) */
+.banner-area.another {
+	height: 250px;
+}
+
+.page-banner {
+  position: absolute;
+  width: 100%;
+  color: #fff;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 100;
+}
+.page-banner h4 {
+  text-transform: capitalize;
+  font-size: 60px;
+  font-weight: 600;
+}
+  /* (Rooms) */
+  .rooms.another {
+    padding-bottom: 0;
+  }
+
+  /* (Services) */
+  .services-area.another {
+    background-color: #fff;
+  }
+  .title.another h1 {
+    color: #333;
+  }
+  .services.another {
+    padding-bottom: 0;
+  }
+  .single-service.another h4 {
+    color: #333;
+  }
+
+  /* (Testimonials) */
+  
+.single-testimonial.another {
+  flex-basis: 570px;
+  padding: 30px;
+}
+.single-testimonial.another i {
+  margin-left: 0;
+  transform: translate(0px);
+}
+.single-testimonial.another p {
+  text-align: left;
+}
+.single-testimonial.another .client-info {
+  justify-content: left;
+}
+
+
+/* (Contact) */
+
+.contact-form.another .title {
+  text-align: left;
+  margin-bottom: 40px;
+}
+.contact-form.another .title h1 {
+  color: #333;
+}
+.contact-form.another .title p {
+  font-size: 23px;
+  color: #666666;
+}
+.contact-form.another form {
+	border: 0;
+	padding: 0;
+}
+
+.information {
+	margin-top: 40px;
+}
+.information h4, .address h4 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.information span {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 23px;
+  color: #666666;
+}
+.information ul li {
+  display: inline-block;
+  margin-right: 5px;
+}
+.information ul li a i {
+  color: #666;
+  font-size: 19px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  transition: .3s;
+}
+.information ul {
+  margin: 30px 0;
+}
+.information ul li a i:hover {
+  color: #fff;
+  background-color: #ff6347;
+}
+.address {
+  margin-top: 50px;
+}
+.address i {
+	font-size: 17px;
+	margin-right: 15px;
+}
